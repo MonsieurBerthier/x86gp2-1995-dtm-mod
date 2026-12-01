@@ -1,0 +1,278 @@
+power_curve = [
+    0,
+    0,
+    25,
+    50,
+    75,
+    100,
+    125,
+    150,
+    175,
+    200,
+    225,
+    250,
+    275,
+    300,
+    325,
+    350,
+    375,
+    403,
+    430,
+    456,
+    488,
+    515,
+    545,
+    574,
+    600,
+    635,
+    665,
+    705,
+    749,
+    775,
+    757,
+    730,
+    711,
+    700,
+    691,
+    682,
+]
+
+[meta]
+format = "gp2ws-physics"
+version = 1
+
+[fields]
+abs_threshold = 256000
+ai_brake_strength = 8
+ai_follow_base_1 = -4096
+ai_follow_base_2 = -3072
+ai_follow_base_3 = -24576
+ai_follow_base_4 = -1024
+ai_follow_base_5 = -2048
+ai_follow_base_6 = -4096
+ai_follow_base_7 = -512
+ai_follow_floor_1 = 64512
+ai_follow_floor_2 = 53248
+ai_follow_floor_3 = 20480
+ai_tow_strength = 0
+arb_factor = 196608
+bottoming_stiffness = 240000
+brake_fail_mult = 4096
+brake_force = 1441792
+bump_grass = 786432
+bump_gravel = 1310720
+bump_rebound_ratio = 8192
+bump_track_scale = 65536
+bumpstop_rate_fl = 1000
+bumpstop_rate_fr = 1000
+bumpstop_rate_rl = 1000
+bumpstop_rate_rr = 1000
+camber_fl = 0
+camber_fr = 0
+camber_rl = 0
+camber_rr = 0
+cc_grip_qual = 16588
+cc_grip_race = 16588
+clutch_blend_gain = 262144
+clutch_rpm_lag = 32768
+clutch_slip_decay = 4096
+cog_front_arm = 94928
+cog_height = 17438
+cog_rear_arm = 65955
+damage_load_floor_fl = 917504
+damage_load_floor_fr = 917504
+damage_load_floor_rl = 1048576
+damage_load_floor_rr = 1048576
+damage_probability = 256
+damper_knee_neg = -43690
+damper_knee_pos = 43690
+df_scale = 44369
+diff_lock = 24576
+dmg_thr_a_fl = 1703936
+dmg_thr_a_fr = 1703936
+dmg_thr_a_rl = 1835008
+dmg_thr_a_rr = 1835008
+dmg_thr_b_fl = 1835008
+dmg_thr_b_fr = 1835008
+dmg_thr_b_rl = 2097152
+dmg_thr_b_rr = 2097152
+dmg_thr_c_fl = 1048576
+dmg_thr_c_fr = 1048576
+dmg_thr_c_rl = 2359296
+dmg_thr_c_rr = 2359296
+dmg_thr_d_fl = 1310720
+dmg_thr_d_fr = 1310720
+dmg_thr_d_rl = 3145728
+dmg_thr_d_rr = 3145728
+downshift_guard = 14800
+downshift_margin = 800
+droop_stiffness = 9600
+engine_brake_pitch = 3072
+engine_braking = 2560
+engine_force_scale = 15728
+engine_kill_threshold = 7424
+engine_spin_down = 4000
+final_drive = 111522
+free_length_fl = 278528
+free_length_fr = 278528
+free_length_rl = 283984
+free_length_rr = 283984
+front_aero_scale = 6389
+front_ride_ref = 12040
+front_ride_sens = 1561
+front_wing_floor = 2064
+front_wing_slope = 430
+fuel_burn_base = 1970
+fuel_factor = 1627167
+fuel_weight_div = 563
+fuel_weight_mult = 437318
+ge_clamp_front = 51600
+ge_clamp_rear = 86000
+ge_master_scale = 16384
+gearing_base_1 = 304
+gearing_base_2 = 1728
+gravity = -524288
+gyr_pitch = 220
+gyr_roll = 104
+gyr_yaw = 247
+heave_gain = 65536
+heave_knee = 65536
+idle_rpm = 3712
+inertia_fuel = 60000
+kerb_a_h1 = 18
+kerb_a_h2 = 26
+kerb_a_x1 = 110
+kerb_a_x2 = 300
+kerb_b_h1 = 14
+kerb_b_h2 = 24
+kerb_b_x1 = 178
+kerb_b_x2 = 356
+lateral_drag_x = 6656
+lateral_drag_y = 22528
+max_rpm = 15000
+min_grip_clamp = 11264
+min_upshift_speed = 4608
+misfire_probability = 128
+norm_weight = 2100
+packer_cap_fl = 34400
+packer_cap_fr = 34400
+packer_cap_rl = 68800
+packer_cap_rr = 68800
+packer_factor = 14091072
+pitch_gain = 16384
+pitch_knee = 134217728
+plank_wear_rate = 4096
+practice_fuel_laps = 12
+qual_fuel_laps = 4
+rake_reference = 13760
+rake_sens_split = 3121
+rake_sens_total = 3121
+rear_df_floor = 2064
+rear_df_slope = 430
+rear_drag_floor = 1792
+rear_drag_slope = 1259
+rear_lateral_blend = 6144
+rear_wing_drag_factor = 4096
+rebound_factor = 5529600
+reengage_rpm_hi = 9000
+reengage_rpm_lo = 8000
+rev_limiter = 15200
+roll_gain = 16384
+roll_knee = 134217728
+rpm_light_1 = 7000
+rpm_light_2 = 7500
+rpm_light_3 = 8000
+rpm_light_4 = 8500
+segment_grip_boost = 17408
+shift_cut_ai = 4096
+shift_cut_player = 2560
+slip_decay_fl = 2228224
+slip_decay_fr = 2228224
+slip_decay_rl = 1310720
+slip_decay_rr = 1310720
+slip_prescale = 682
+spin_gain_driven_fl = 131072
+spin_gain_driven_fr = 131072
+spin_gain_driven_rl = 98304
+spin_gain_driven_rr = 98304
+spin_gain_lock_fl = 131072
+spin_gain_lock_fr = 131072
+spin_gain_lock_rl = 98304
+spin_gain_lock_rr = 98304
+spring_break_drop = 32768
+spring_break_fl = 118030336
+spring_break_fr = 118030336
+spring_break_rl = 118095872
+spring_break_rr = 118095872
+spring_factor = 1966080
+std_weight = 2100
+steer_base_lock = 2048
+steer_master_clamp = 6372
+surf_grip_grass = 10240
+surf_grip_gravel = 12288
+surf_grip_kerb_high = 16384
+surf_grip_kerb_low = 16384
+surf_grip_track = 16384
+surf_rough_grass = 2048
+surf_rough_gravel = 12288
+surf_rough_kerb_high = 256
+surf_rough_kerb_low = 256
+surf_rough_track = 256
+surf_traction_grass = 16384
+surf_traction_gravel = 16384
+surf_traction_kerb_high = 1024
+surf_traction_kerb_low = 1024
+surf_traction_track = 16384
+tc_ramp_rate = 4096
+tow_align_width = 512
+tow_max_range = 7
+tow_max_wake = 256
+tow_min_speed = 2816
+tow_reach = 384
+tow_strength = 262144
+track_front = 90113
+track_rear = 86596
+tyre_base_a = 18592
+tyre_base_b = 18848
+tyre_base_c = 19104
+tyre_base_d = 19360
+tyre_damping_fl = 256
+tyre_damping_fr = 256
+tyre_damping_rl = 256
+tyre_damping_rr = 256
+tyre_grip_a = 12288
+tyre_grip_b = 16384
+tyre_grip_c = 24576
+tyre_grip_d = 49152
+tyre_k1_front = -117651
+tyre_k1_rear = -87327
+tyre_k2_front = 35307
+tyre_k2_rear = 33161
+tyre_k3_front = 251904
+tyre_k3_rear = 327616
+tyre_k5_front = 972
+tyre_k5_rear = 1064
+tyre_k6_front = 70249
+tyre_k6_rear = 18292
+tyre_k7_front = 6404
+tyre_k7_rear = 4000
+tyre_spring = 24000
+tyre_spring_init_fl = 200
+tyre_spring_init_fr = 200
+tyre_spring_init_rl = 200
+tyre_spring_init_rr = 200
+tyre_worn_floor = 17920
+unsprung_front = 44
+unsprung_rear = 55
+upshift_block_rpm = 9000
+wall_friction = 14848
+wall_restitution = 4096
+wall_yaw_clamp = 6144
+wall_yaw_gain = 131072
+wear_rate_fl = 1024
+wear_rate_fr = 1024
+wear_rate_rl = 640
+wear_rate_rr = 640
+wing_dmg_front_boost = 20480
+wing_dmg_front_loss = 12288
+wing_dmg_loss = 12288

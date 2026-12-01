@@ -23,6 +23,7 @@ carshape "1995_dtm.dat"   // if not default then a filename from the mod's carsh
 car_shadow "1995_dtm.jam"  // if noy default then a filename from the mod's carshape folder
 engine_sound "1995_DTM" // a directory name from the enginesounds directory
 cockpit "1995_DTM" // either "default" or a directory from content/cockpits/
+physics "1995_DTM" // either "default" or a directory from content/physics/
 
 tyre_dry_type "slick"  // or grooved
 tyre_brand#0 "nobranding"   // "default" (yellow Goodyear), "nobranding" or a filename from content/tyrebrands/ without the extension, the extension and the format is assumed to be .png
