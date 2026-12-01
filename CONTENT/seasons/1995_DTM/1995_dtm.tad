@@ -14,7 +14,7 @@ author "Berthier"
 description "Relive the legendary 1995 DTM Championship with authentic cars, teams, liveries, and immersive racing action from the golden era of touring car racing."
 year 1995
 
-car_weight_lbs 1313   // or kg, GP2's native format is lbs, lbs is used here to keep the exact vanilla value, you can use kg but that will go through a conversion first
+car_weight_lbs 2100   // or kg, GP2's native format is lbs, lbs is used here to keep the exact vanilla value, you can use kg but that will go through a conversion first
 pit_speed_limit_mph 50   // or kmh, GP2's native format is mph, mph is used here to keep the exact vanilla value, you can use kmh but that will go through a conversion first
 
 refuelling 0		// 0 = off (no refuelling is allowed during races in DTM, at least in 1995)
@@ -47,9 +47,9 @@ TEAM #1
 	mirror_color 187 179 7
 	frontwing_color 231 231 231
 
-	power_race 760
-	power_quali 760
-	fail_prob 6700
+	power_race 685
+	power_quali 685
+	fail_prob 8704
 
 	CREW
 	{
@@ -75,9 +75,9 @@ TEAM #1
 		driver_name "Klaus Ludwig"
 		driver_nationality "DEU"
 
-		driver_grip_race 15888
-		driver_grip_quali 15888
-		driver_random_grip_range 1434
+		driver_grip_race 15317
+		driver_grip_quali 15317
+		driver_random_grip_range 1694
 	}
 
 	DRIVER #2
@@ -86,9 +86,9 @@ TEAM #1
 		driver_name "Keke Rosberg"
 		driver_nationality "FIN"
 
-		driver_grip_race 15263
-		driver_grip_quali 15263
-		driver_random_grip_range 2059
+		driver_grip_race 14159
+		driver_grip_quali 14159
+		driver_random_grip_range 1954
 	}
 }
 
@@ -107,9 +107,9 @@ TEAM #2
 	mirror_color 43 112 197
 	frontwing_color 43 43 43
 
-	power_race 780
-	power_quali 780
-	fail_prob 500
+	power_race 685
+	power_quali 685
+	fail_prob 512
 
 	CREW
 	{
@@ -135,9 +135,9 @@ TEAM #2
 		driver_name "Jorg van Ommen"
 		driver_nationality "DEU"
 
-		driver_grip_race 15980
-		driver_grip_quali 15980
-		driver_random_grip_range 1342
+		driver_grip_race 15624
+		driver_grip_quali 15624
+		driver_random_grip_range 1471
 	}
 
 	DRIVER #2
@@ -146,9 +146,9 @@ TEAM #2
 		driver_name "Jan Magnussen"
 		driver_nationality "DNK"
 
-		driver_grip_race 15606
-		driver_grip_quali 15606
-		driver_random_grip_range 1716
+		driver_grip_race 14747
+		driver_grip_quali 14747
+		driver_random_grip_range 1905
 	}
 }
 
@@ -167,9 +167,9 @@ TEAM #3
 	mirror_color 20 20 20
 	frontwing_color 255 215 7
 
-	power_race 760
-	power_quali 760
-	fail_prob 3500
+	power_race 685
+	power_quali 685
+	fail_prob 4608
 
 	CREW
 	{
@@ -195,9 +195,9 @@ TEAM #3
 		driver_name "Alexander Grau"
 		driver_nationality "DEU"
 
-		driver_grip_race 15739
-		driver_grip_quali 15739
-		driver_random_grip_range 1583
+		driver_grip_race 15097
+		driver_grip_quali 15097
+		driver_random_grip_range 2471
 	}
 
 	DRIVER #2
@@ -206,9 +206,9 @@ TEAM #3
 		driver_name "Kurt Thiim"
 		driver_nationality "DNK"
 
-		driver_grip_race 15857
-		driver_grip_quali 15857
-		driver_random_grip_range 1465
+		driver_grip_race 15281
+		driver_grip_quali 15281
+		driver_random_grip_range 1902
 	}
 }
 
@@ -227,9 +227,9 @@ TEAM #4
 	mirror_color 238 238 238
 	frontwing_color 238 238 238
 
-	power_race 760
-	power_quali 760
-	fail_prob 5800
+	power_race 670
+	power_quali 670
+	fail_prob 5632
 
 	CREW
 	{
@@ -255,9 +255,9 @@ TEAM #4
 		driver_name "Alessandro Nannini"
 		driver_nationality "ITA"
 
-		driver_grip_race 15529
-		driver_grip_quali 15529
-		driver_random_grip_range 1793
+		driver_grip_race 14655
+		driver_grip_quali 14655
+		driver_random_grip_range 2947
 	}
 
 	DRIVER #2
@@ -266,9 +266,9 @@ TEAM #4
 		driver_name "Nicola Larini"
 		driver_nationality "ITA"
 
-		driver_grip_race 15765
-		driver_grip_quali 15765
-		driver_random_grip_range 1557
+		driver_grip_race 15152
+		driver_grip_quali 15152
+		driver_random_grip_range 1476
 	}
 }
 
@@ -287,9 +287,9 @@ TEAM #5
 	mirror_color 20 20 20
 	frontwing_color 231 231 231
 
-	power_race 740
-	power_quali 740
-	fail_prob 5200
+	power_race 685
+	power_quali 685
+	fail_prob 7680
 
 	CREW
 	{
@@ -315,9 +315,9 @@ TEAM #5
 		driver_name "Manuel Reuter"
 		driver_nationality "DEU"
 
-		driver_grip_race 15478
-		driver_grip_quali 15478
-		driver_random_grip_range 1844
+		driver_grip_race 14563
+		driver_grip_quali 14563
+		driver_random_grip_range 3738
 	}
 
 	DRIVER #2
@@ -326,9 +326,9 @@ TEAM #5
 		driver_name "Yannick Dalmas"
 		driver_nationality "FRA"
 
-		driver_grip_race 15227
-		driver_grip_quali 15227
-		driver_random_grip_range 2095
+		driver_grip_race 14159
+		driver_grip_quali 14159
+		driver_random_grip_range 1877
 	}
 }
 
@@ -347,9 +347,9 @@ TEAM #6
 	mirror_color 199 0 0
 	frontwing_color 199 0 0
 
-	power_race 720
-	power_quali 720
-	fail_prob 500
+	power_race 670
+	power_quali 670
+	fail_prob 512
 
 	CREW
 	{
@@ -375,9 +375,9 @@ TEAM #6
 		driver_name "Christian Danner"
 		driver_nationality "DEU"
 
-		driver_grip_race 15591
-		driver_grip_quali 15591
-		driver_random_grip_range 1731
+		driver_grip_race 14729
+		driver_grip_quali 14729
+		driver_random_grip_range 2693
 	}
 
 	DRIVER #2
@@ -386,9 +386,9 @@ TEAM #6
 		driver_name "Michele Alboreto"
 		driver_nationality "ITA"
 
-		driver_grip_race 14838
-		driver_grip_quali 14838
-		driver_random_grip_range 2484
+		driver_grip_race 13920
+		driver_grip_quali 13920
+		driver_random_grip_range 1470
 	}
 }
 
@@ -407,9 +407,9 @@ TEAM #7
 	mirror_color 20 20 20
 	frontwing_color 20 20 20
 
-	power_race 700
-	power_quali 700
-	fail_prob 8700
+	power_race 670
+	power_quali 670
+	fail_prob 5632
 
 	CREW
 	{
@@ -435,9 +435,9 @@ TEAM #7
 		driver_name "Gianni Giudici"
 		driver_nationality "ITA"
 
-		driver_grip_race 14393
-		driver_grip_quali 14393
-		driver_random_grip_range 2929
+		driver_grip_race 13846
+		driver_grip_quali 13846
+		driver_random_grip_range 1625
 	}
 
 	DRIVER #2
@@ -446,9 +446,9 @@ TEAM #7
 		driver_name "Gabriele Tarquini"
 		driver_nationality "ITA"
 
-		driver_grip_race 14055
-		driver_grip_quali 14055
-		driver_random_grip_range 3476
+		driver_grip_race 13846
+		driver_grip_quali 13846
+		driver_random_grip_range 2041
 	}
 }
 
@@ -467,9 +467,9 @@ TEAM #8
 	mirror_color 221 255 20
 	frontwing_color 175 175 175
 
-	power_race 800
-	power_quali 800
-	fail_prob 3500
+	power_race 685
+	power_quali 685
+	fail_prob 2560
 
 	CREW
 	{
@@ -497,7 +497,7 @@ TEAM #8
 
 		driver_grip_race 16384
 		driver_grip_quali 16384
-		driver_random_grip_range 1224
+		driver_random_grip_range 2145
 	}
 
 	DRIVER #2
@@ -506,9 +506,9 @@ TEAM #8
 		driver_name "Dario Franchitti"
 		driver_nationality "GBR"
 
-		driver_grip_race 15770
-		driver_grip_quali 15770
-		driver_random_grip_range 1552
+		driver_grip_race 15207
+		driver_grip_quali 15207
+		driver_random_grip_range 1444
 	}
 }
 
@@ -527,9 +527,9 @@ TEAM #9
 	mirror_color 20 20 20
 	frontwing_color 199 0 0
 
-	power_race 700
-	power_quali 700
-	fail_prob 5200
+	power_race 685
+	power_quali 685
+	fail_prob 4608
 
 	CREW
 	{
@@ -555,9 +555,9 @@ TEAM #9
 		driver_name "Louis Krages"
 		driver_nationality "DEU"
 
-		driver_grip_race 14767
-		driver_grip_quali 14767
-		driver_random_grip_range 2555
+		driver_grip_race 13901
+		driver_grip_quali 13901
+		driver_random_grip_range 1413
 	}
 
 	DRIVER #2
@@ -566,9 +566,9 @@ TEAM #9
 		driver_name "Ellen Lohr"
 		driver_nationality "DEU"
 
-		driver_grip_race 15279
-		driver_grip_quali 15279
-		driver_random_grip_range 2043
+		driver_grip_race 14177
+		driver_grip_quali 14177
+		driver_random_grip_range 1224
 	}
 }
 
@@ -587,9 +587,9 @@ TEAM #10
 	mirror_color 219 107 7
 	frontwing_color 219 107 7
 
-	power_race 740
-	power_quali 740
-	fail_prob 6300
+	power_race 670
+	power_quali 670
+	fail_prob 6656
 
 	CREW
 	{
@@ -615,9 +615,9 @@ TEAM #10
 		driver_name "Stefano Modena"
 		driver_nationality "ITA"
 
-		driver_grip_race 15381
-		driver_grip_quali 15381
-		driver_random_grip_range 1941
+		driver_grip_race 14324
+		driver_grip_quali 14324
+		driver_random_grip_range 2546
 	}
 
 	DRIVER #2
@@ -626,9 +626,9 @@ TEAM #10
 		driver_name "Michael Bartels"
 		driver_nationality "DEU"
 
-		driver_grip_race 15565
-		driver_grip_quali 15565
-		driver_random_grip_range 1757
+		driver_grip_race 14710
+		driver_grip_quali 14710
+		driver_random_grip_range 2677
 	}
 }
 
@@ -647,9 +647,9 @@ TEAM #11
 	mirror_color 20 20 20
 	frontwing_color 20 20 20
 
-	power_race 720
-	power_quali 720
-	fail_prob 3600
+	power_race 685
+	power_quali 685
+	fail_prob 3584
 
 	CREW
 	{
@@ -675,9 +675,9 @@ TEAM #11
 		driver_name "J.J. Lehto"
 		driver_nationality "FIN"
 
-		driver_grip_race 15468
-		driver_grip_quali 15468
-		driver_random_grip_range 1854
+		driver_grip_race 14508
+		driver_grip_quali 14508
+		driver_random_grip_range 2538
 	}
 
 	DRIVER #2
@@ -686,9 +686,9 @@ TEAM #11
 		driver_name "Ni Amorim"
 		driver_nationality "PRT"
 
-		driver_grip_race 14869
-		driver_grip_quali 14869
-		driver_random_grip_range 2453
+		driver_grip_race 13938
+		driver_grip_quali 13938
+		driver_random_grip_range 1612
 	}
 }
 
@@ -707,9 +707,9 @@ TEAM #12
 	mirror_color 76 122 23
 	frontwing_color 76 122 23
 
-	power_race 720
-	power_quali 720
-	fail_prob 5200
+	power_race 685
+	power_quali 685
+	fail_prob 3584
 
 	CREW
 	{
@@ -735,9 +735,9 @@ TEAM #12
 		driver_name "Uwe Alzen"
 		driver_nationality "DEU"
 
-		driver_grip_race 15442
-		driver_grip_quali 15442
-		driver_random_grip_range 1880
+		driver_grip_race 14471
+		driver_grip_quali 14471
+		driver_random_grip_range 2204
 	}
 
 	DRIVER #2
@@ -746,9 +746,9 @@ TEAM #12
 		driver_name "Bernd Maylander"
 		driver_nationality "DEU"
 
-		driver_grip_race 15202
-		driver_grip_quali 15202
-		driver_random_grip_range 2120
+		driver_grip_race 14067
+		driver_grip_quali 14067
+		driver_random_grip_range 1693
 	}
 }
 
@@ -767,9 +767,9 @@ TEAM #13
 	mirror_color 252 117 66
 	frontwing_color 19 39 147
 
-	power_race 670
-	power_quali 670
-	fail_prob 5400
+	power_race 685
+	power_quali 685
+	fail_prob 2560
 
 	CREW
 	{
@@ -795,9 +795,9 @@ TEAM #13
 		driver_name "Gerd Ruch"
 		driver_nationality "DEU"
 
-		driver_grip_race 14247
-		driver_grip_quali 14247
-		driver_random_grip_range 3267
+		driver_grip_race 13846
+		driver_grip_quali 13846
+		driver_random_grip_range 1305
 	}
 
 	DRIVER #2
@@ -808,7 +808,7 @@ TEAM #13
 
 		driver_grip_race 13846
 		driver_grip_quali 13846
-		driver_random_grip_range 3738
+		driver_random_grip_range 2041
 	}
 }
 
@@ -829,7 +829,7 @@ TEAM #14
 
 	power_race 670
 	power_quali 670
-	fail_prob 5400
+	fail_prob 1536
 
 	CREW
 	{
@@ -855,9 +855,9 @@ TEAM #14
 		driver_name "Stig Amthor"
 		driver_nationality "DEU"
 
-		driver_grip_race 14439
-		driver_grip_quali 14439
-		driver_random_grip_range 2883
+		driver_grip_race 13864
+		driver_grip_quali 13864
+		driver_random_grip_range 2357
 	}
 
 	DRIVER #2
@@ -866,8 +866,8 @@ TEAM #14
 		driver_name "Giancarlo Fisichella"
 		driver_nationality "ITA"
 
-		driver_grip_race 15437
-		driver_grip_quali 15437
-		driver_random_grip_range 1885
+		driver_grip_race 14398
+		driver_grip_quali 14398
+		driver_random_grip_range 2689
 	}
 }
