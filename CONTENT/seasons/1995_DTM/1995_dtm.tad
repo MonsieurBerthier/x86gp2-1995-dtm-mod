@@ -20,6 +20,7 @@ pit_speed_limit_mph 50   // or kmh, GP2's native format is mph, mph is used here
 refuelling 0		// 0 = off (no refuelling is allowed during races in DTM, at least in 1995)
 
 carshape "1995_dtm.dat"   // if not default then a filename from the mod's carshapes folder
+car_shadow "1995_dtm.jam"  // if noy default then a filename from the mod's carshape folder
 engine_sound "1995_DTM" // a directory name from the enginesounds directory
 
 tyre_dry_type "slick"  // or grooved
