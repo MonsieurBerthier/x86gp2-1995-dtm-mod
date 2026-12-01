@@ -5,22 +5,22 @@ year 1995
 // has to have 16 tracks
 TRACKS
 {
-	#01 "Hockenheim_short" "Hockenheim (Short) - Race 1"
-	#02 "Hockenheim_short" "Hockenheim (Short) - Race 2"
-	#03 "AVUS" "AVUS - Race 1"
-	#04 "AVUS" "AVUS - Race 2"
-	#05 "Norisring" "Norisring - Race 1"
-	#06 "Norisring" "Norisring - Race 2"
-	#07 "Diepholz" "Diepholz - Race 1"
-	#08 "Diepholz" "Diepholz - Race 2"
-	#09 "Nurburgring" "Nurburgring - Race 1"
-	#10 "Nurburgring" "Nurburgring - Race 2"
-	#11 "Wunstorf" "Wunstorf - Race 1"
-	#12 "Wunstorf" "Wunstorf - Race 2"
-	#13 "Erding" "Erding - Race 1"
-	#14 "Erding" "Erding - Race 2"
-	#15 "Hockenheim" "Hockenheim - Race 1"
-	#16 "Hockenheim" "Hockenheim - Race 2"
+	#01 "Hockenheim_short" "Hockenheim (Short) - Race 1" "Hocken. R1"
+	#02 "Hockenheim_short" "Hockenheim (Short) - Race 2" "Hocken. R2"
+	#03 "AVUS" "AVUS - Race 1" "AVUS R1"
+	#04 "AVUS" "AVUS - Race 2" "AVUS R2"
+	#05 "Norisring" "Norisring - Race 1" "Norisring R1"
+	#06 "Norisring" "Norisring - Race 2" "Norisring R2"
+	#07 "Diepholz" "Diepholz - Race 1" "Diepholz R1"
+	#08 "Diepholz" "Diepholz - Race 2" "Diepholz R2"
+	#09 "Nurburgring" "Nurburgring - Race 1" "Nurburg. R1"
+	#10 "Nurburgring" "Nurburgring - Race 2" "Nurburg. R2"
+	#11 "Wunstorf" "Wunstorf - Race 1" "Wunstorf R1"
+	#12 "Wunstorf" "Wunstorf - Race 2" "Wunstorf R2"
+	#13 "Erding" "Erding - Race 1" "Erding R1"
+	#14 "Erding" "Erding - Race 2" "Erding R2"
+	#15 "Hockenheim" "Hockenheim - Race 1"  "Hocken. R1"
+	#16 "Hockenheim" "Hockenheim - Race 2" "Hocken. R2"
 }
 
 // it can go down to P26
