@@ -101,6 +101,8 @@ CREDITS
 
 	Carshape						Dan Richards (pixeldreams)
 	Car liveries					Berthier
+	Car cockpit						Berthier
+	Car physics						Berthier
 	Track AVUS 						Andreas Schulz
 	Track Diepholz					Andreas Schulz
 	Track Erding					Andreas Schulz
@@ -111,4 +113,8 @@ CREDITS
 	Track Wunstorf					Andreas Schulz
 	Teams and drivers file 			Berthier
 	Championship file 				Berthier
-	
+
+
+THANKS TO
+
+	Hatcher : I made it but he made it possible.
