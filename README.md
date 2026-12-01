@@ -1,7 +1,7 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.0-green.svg" />
-  <img src="https://img.shields.io/badge/Grand Prix 2-v1.0b US-blue.svg" />
-  <img src="https://img.shields.io/badge/x86GP2-0.881-blue.svg" />
+  <img src="https://img.shields.io/badge/Version-v2.0-green.svg" />
+  <img src="https://img.shields.io/badge/Grand Prix 2-v1.0b EN-blue.svg" />
+  <img src="https://img.shields.io/badge/x86GP2-0.907-blue.svg" />
 </p>
 
 
@@ -13,7 +13,8 @@ or Deutsche Tourenwagen Meisterschaft (DTM) in German.
 This mod transforms Grand Prix 2 into a 1995 DTM experience with
 a complete championship, period correct touring cars and liveries, 
 historically accurate tracks and race distances, custom driver 
-performances and championship points.
+performances, championship points, as well as dedicated cockpits 
+and vehicle physics.
 
 
 ## Screenshots
@@ -22,7 +23,7 @@ performances and championship points.
   <img width="800" height="469" alt="screenshot_1" src="https://github.com/user-attachments/assets/27953505-c6d6-44c9-af22-d04365705061" />
   <img width="800" height="470" alt="screenshot_2" src="https://github.com/user-attachments/assets/c40eef6e-6e9d-4a03-a1de-cebacfb4e893" />
   <img width="800" height="469" alt="screenshot_3" src="https://github.com/user-attachments/assets/0716f0b8-9386-46e4-8b1b-d0a78bb918e7" />
-  <img width="800" height="449" alt="screenshot_4" src="https://github.com/user-attachments/assets/f065a769-97f4-4a5f-b4d7-2abb35126af0" />
+  <img width="800" height="450" alt="screenshot_4" src="https://github.com/user-attachments/assets/2c7dfb1a-5a93-4faa-971b-e35c6c723335" />
 </p>
 
 
@@ -113,25 +114,6 @@ The points awarded in the championship follow the 1995 DTM scoring system:
 
 Merge the `CONTENT` folder with the one located in the x86GP2 Grand Prix 2 installation directory.
 
-Additionally, if you also want to update the shadows beneath the cars, merge the `GAMEJAMS` folder 
-with the one located in the Grand Prix 2 installation directory. 
-It is recommended to make a backup of the `CSHAD1.JAM` file before merging.
-
-
-## Limitations
-
-Here are a few details that make this mod imperfect:
-
-1. The cockpit is still the original one.
-
-2. The steering wheel is still the original one.
-
-3. The F1 wheels added by x86GP2 are still visible.
-
-4. The helmets shown in the driver selection menu are still the two original ones.
-
-5. The track names in the track selection menu are based on the country names, such as `Germany` or `Europe GP`.
-
 
 ## Credits
 
@@ -140,6 +122,8 @@ Item                     | Author
 Carshape (base)          | Dan Richards (pixeldreams)
 Carshape (mirrors fix)   | Berthier
 Car liveries             | Berthier
+Car cockpit              | Berthier
+Car physics              | Berthier
 Track AVUS               | Andreas Schulz
 Track Diepholz           | Andreas Schulz
 Track Erding             | Andreas Schulz
